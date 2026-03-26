@@ -2,6 +2,10 @@ import os
 import subprocess
 import requests
 
+from dotenv import load_dotenv
+
+# 🔥 Load .env file
+load_dotenv()
 # 🔥 CONFIG
 REPO_PATH = r"C:\Users\Compro\Projects\work\Sample_Automate_Repo"
 BRANCH_NAME = "sonarFix"
